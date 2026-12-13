@@ -1,0 +1,171 @@
+# title	difficulty	freq	topics   (priority list, sorted by how often each problem is reported in interviews)
+LRU Cache	Medium	93.3	Hash Table, Linked List, Design
+Longest Substring Without Repeating Characters	Medium	87.5	Hash Table, String, Sliding Window
+Best Time to Buy and Sell Stock	Easy	87.5	Array, Dynamic Programming
+Two Sum	Easy	85.4	Array, Hash Table
+Group Anagrams	Medium	82.1	Hash Table, String, Sorting
+Merge k Sorted Lists	Hard	82.1	Linked List, Heap, Divide and Conquer
+Special Binary String	Hard	100.0	String, Divide and Conquer, Sorting
+Restore IP Addresses	Medium	78.1	String, Backtracking
+Valid Parentheses	Easy	78.1	String, Stack
+Maximize Greatness of an Array	Medium	75.9	Two Pointers, Greedy, Sorting
+Last Stone Weight	Easy	75.9	Heap
+Maximum Subarray	Medium	75.0	Array, Dynamic Programming
+Minimum Operations to Reduce an Integer to 0	Medium	75.0	Greedy, Bit Manipulation
+Fizz Buzz	Easy	75.0	Math, Simulation
+Number of Islands	Medium	75.0	Graph, BFS, DFS, Union-Find
+Search in Rotated Sorted Array	Medium	75.0	Binary Search
+Maximum Number of Visible Points	Hard	75.0	Geometry, Sliding Window, Sorting
+Container With Most Water	Medium	70.7	Two Pointers, Greedy
+Trapping Rain Water	Hard	70.7	Two Pointers, Monotonic Stack
+Top K Frequent Elements	Medium	67.6	Hash Table, Heap, Bucket Sort
+Reverse Bits	Easy	67.6	Bit Manipulation
+4Sum	Medium	64.0	Two Pointers, Sorting
+Copy List with Random Pointer	Medium	64.0	Hash Table, Linked List
+Find The Original Array of Prefix Xor	Medium	64.0	Bit Manipulation
+Sliding Window Maximum	Hard	64.0	Sliding Window, Monotonic Queue
+Break a Palindrome	Medium	62.5	String, Greedy
+Dot Product of Two Sparse Vectors	Medium	62.5	Hash Table, Two Pointers, Design
+Find the Duplicate Number	Medium	62.5	Two Pointers, Binary Search, Cycle Detection
+Insert Delete GetRandom O(1)	Medium	62.5	Hash Table, Design, Randomized
+Max Sum of a Pair With Equal Sum of Digits	Medium	62.5	Hash Table, Heap
+Fibonacci Number	Easy	62.5	Math, Dynamic Programming
+Missing Number	Easy	62.5	Math, Bit Manipulation
+Move Zeroes	Easy	62.5	Two Pointers
+Reverse Linked List	Easy	62.5	Linked List
+Merge Intervals	Medium	62.5	Sorting, Intervals
+Product of Array Except Self	Medium	62.5	Prefix Sum
+Rectangle Area	Medium	62.5	Math, Geometry
+Reverse Words in a String	Medium	62.5	Two Pointers, String
+Rotate List	Medium	62.5	Linked List, Two Pointers
+Task Scheduler II	Medium	62.5	Hash Table, Simulation
+Unique Paths II	Medium	62.5	Dynamic Programming, Matrix
+Decode String	Medium	59.8	String, Stack, Recursion
+Rotate Image	Medium	59.8	Math, Matrix
+Subarray Sum Equals K	Medium	59.8	Hash Table, Prefix Sum
+3Sum	Medium	54.6	Two Pointers, Sorting
+Add Two Numbers	Medium	54.6	Linked List, Math
+Asteroid Collision	Medium	54.6	Stack, Simulation
+Design Circular Queue	Medium	54.6	Design, Queue
+House Robber	Medium	54.6	Dynamic Programming
+Linked List Cycle	Easy	54.6	Linked List, Two Pointers
+Merge Sorted Array	Easy	54.6	Two Pointers, Sorting
+Minimum Absolute Difference	Easy	54.6	Sorting
+Power of Two	Easy	54.6	Math, Bit Manipulation
+Valid Anagram	Easy	54.6	Hash Table, Sorting
+Koko Eating Bananas	Medium	54.6	Binary Search
+Longest Consecutive Sequence	Medium	54.6	Hash Table, Union-Find
+Maximum Number of Events That Can Be Attended	Medium	54.6	Greedy, Sorting, Heap
+Remove Stones to Minimize the Total	Medium	54.6	Greedy, Heap
+Sort Colors	Medium	54.6	Two Pointers, Sorting
+String Compression	Medium	54.6	Two Pointers, String
+String to Integer (atoi)	Medium	54.6	String
+Integer to English Words	Hard	50.0	Math, String, Recursion
+Serialize and Deserialize Binary Tree	Hard	50.0	Tree, DFS, BFS, Design
+Climbing Stairs	Easy	50.0	Math, Dynamic Programming
+Counting Bits	Easy	50.0	Dynamic Programming, Bit Manipulation
+First Unique Character in a String	Easy	50.0	Hash Table, Queue
+Palindrome Linked List	Easy	50.0	Linked List, Two Pointers
+Remove Duplicates from Sorted List	Easy	50.0	Linked List
+Count the Number of Good Subsequences	Medium	50.0	Math, Combinatorics
+Course Schedule	Medium	50.0	Graph, Topological Sort
+Course Schedule II	Medium	50.0	Graph, Topological Sort
+Find Peak Element	Medium	50.0	Binary Search
+Find the Celebrity	Medium	50.0	Two Pointers, Graph
+Generate Parentheses	Medium	50.0	Backtracking
+Jump Game	Medium	50.0	Greedy, Dynamic Programming
+Kth Largest Element in an Array	Medium	50.0	Heap, Quickselect
+Longest Increasing Subsequence	Medium	50.0	Binary Search, Dynamic Programming
+Maximal Square	Medium	50.0	Dynamic Programming, Matrix
+Min Stack	Medium	50.0	Stack, Design
+Minimum Path Sum	Medium	50.0	Dynamic Programming, Matrix
+Reverse Linked List II	Medium	50.0	Linked List
+Rotting Oranges	Medium	50.0	BFS, Matrix
+Set Matrix Zeroes	Medium	50.0	Hash Table, Matrix
+Spiral Matrix	Medium	50.0	Matrix, Simulation
+Unique Paths	Medium	50.0	Math, Dynamic Programming
+Network Delay Time	Medium	47.9	Graph, Heap, Shortest Path
+Maximum Product of Three Numbers	Easy	47.9	Math, Sorting
+All Nodes Distance K in Binary Tree	Medium	38.7	Tree, BFS, DFS
+All Possible Full Binary Trees	Medium	38.7	Tree, Dynamic Programming
+Best Time to Buy and Sell Stock II	Medium	38.7	Greedy, Dynamic Programming
+Binary Subarrays With Sum	Medium	38.7	Sliding Window, Prefix Sum
+Clone Graph	Medium	38.7	Graph, BFS, DFS
+Compare Version Numbers	Medium	38.7	Two Pointers, String
+Count Primes	Medium	38.7	Math, Sieve
+Contains Duplicate	Easy	38.7	Hash Table, Sorting
+Diameter of Binary Tree	Easy	38.7	Tree, DFS
+Longest Common Prefix	Easy	38.7	String, Trie
+Middle of the Linked List	Easy	38.7	Linked List, Two Pointers
+Number of 1 Bits	Easy	38.7	Bit Manipulation
+Number of Lines To Write String	Easy	38.7	Array, String
+Palindrome Number	Easy	38.7	Math
+Reverse String	Easy	38.7	Two Pointers, String
+Third Maximum Number	Easy	38.7	Array, Sorting
+Word Pattern	Easy	38.7	Hash Table, String
+Daily Temperatures	Medium	38.7	Monotonic Stack
+Design Memory Allocator	Medium	38.7	Hash Table, Design, Simulation
+Find First and Last Position of Element in Sorted Array	Medium	38.7	Binary Search
+Fizz Buzz Multithreaded	Medium	38.7	Concurrency
+Largest Number	Medium	38.7	Greedy, Sorting
+Letter Combinations of a Phone Number	Medium	38.7	Backtracking
+Linked List Random Node	Medium	38.7	Reservoir Sampling
+Longest Palindromic Substring	Medium	38.7	Two Pointers, Dynamic Programming
+Longest Substring with At Most K Distinct Characters	Medium	38.7	Hash Table, Sliding Window
+Merge In Between Linked Lists	Medium	38.7	Linked List
+Minimum Knight Moves	Medium	38.7	BFS
+Next Greater Element II	Medium	38.7	Monotonic Stack
+Number of Ways to Split Array	Medium	38.7	Prefix Sum
+Pow(x, n)	Medium	38.7	Math, Recursion
+Previous Permutation With One Swap	Medium	38.7	Greedy
+Replace Words	Medium	38.7	Hash Table, Trie
+Simplify Path	Medium	38.7	String, Stack
+The Maze	Medium	38.7	BFS, DFS, Matrix
+Top K Frequent Words	Medium	38.7	Hash Table, Heap, Trie
+Delete Duplicate Folders in System	Hard	38.7	Trie, Hashing
+First Missing Positive	Hard	38.7	Array, Hash Table
+Longest Cycle in a Graph	Hard	38.7	Graph, DFS
+Max Points on a Line	Hard	38.7	Math, Geometry, Hash Table
+Median of Two Sorted Arrays	Hard	38.7	Binary Search, Divide and Conquer
+Number of Visible People in a Queue	Hard	38.7	Monotonic Stack
+Read N Characters Given read4 II - Call Multiple Times	Hard	38.7	Simulation, Interactive
+Serialize and Deserialize N-ary Tree	Hard	38.7	Tree, DFS, BFS
+Sliding Puzzle	Hard	38.7	BFS, Backtracking
+Add Two Numbers II	Medium	37.5	Linked List, Stack
+Find K Closest Elements	Medium	37.5	Binary Search, Sliding Window, Heap
+H-Index	Medium	37.5	Sorting, Counting Sort
+Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit	Medium	37.5	Sliding Window, Monotonic Queue
+Maximum Product Subarray	Medium	37.5	Dynamic Programming
+Maximum Sum of Distinct Subarrays With Length K	Medium	37.5	Hash Table, Sliding Window
+Minimum Size Subarray Sum	Medium	37.5	Binary Search, Sliding Window
+Random Pick Index	Medium	37.5	Reservoir Sampling
+Remove Duplicates from Sorted List II	Medium	37.5	Linked List, Two Pointers
+Shuffle an Array	Medium	37.5	Design, Randomized
+Task Scheduler	Medium	37.5	Greedy, Heap, Counting
+Merge Two Sorted Lists	Easy	37.5	Linked List, Recursion
+Sqrt(x)	Easy	37.5	Math, Binary Search
+Find Median from Data Stream	Hard	37.5	Heap, Design, Data Stream
+The Skyline Problem	Hard	37.5	Heap, Line Sweep, Segment Tree
+# --- extra problems from your study plan lists (not in the frequency tracker) ---
+Reorder List	Medium	0	Linked List, Two Pointers
+Reverse Nodes in k-Group	Hard	0	Linked List
+Subsets	Medium	0	Backtracking
+Combination Sum	Medium	0	Backtracking
+Coin Change	Medium	0	Dynamic Programming
+Longest Common Subsequence	Medium	0	Dynamic Programming
+Binary Tree Level Order Traversal	Medium	0	Tree, BFS
+Validate Binary Search Tree	Medium	0	Tree, DFS
+Lowest Common Ancestor of a Binary Tree	Medium	0	Tree, DFS
+Insert Interval	Medium	0	Intervals
+Meeting Rooms II	Medium	0	Intervals, Heap
+Word Break	Medium	0	Dynamic Programming
+Longest Repeating Character Replacement	Medium	0	Sliding Window
+Minimum Window Substring	Hard	0	Sliding Window
+Largest Rectangle in Histogram	Hard	0	Monotonic Stack
+Time Based Key-Value Store	Medium	0	Binary Search, Design
+Word Search	Medium	0	Backtracking
+Number of Connected Components in an Undirected Graph	Medium	0	Graph, Union-Find
+Design Hit Counter	Medium	0	Design, Queue
+Logger Rate Limiter	Easy	0	Design, Hash Table
+Lowest Common Ancestor of a Binary Search Tree	Medium	0	Tree, BST
+LFU Cache	Hard	0	Hash Table, Linked List, Design
